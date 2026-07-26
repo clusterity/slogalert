@@ -1,0 +1,11 @@
+# Binaries and build output
+/bin/
+*.out
+
+# Go coverage
+coverage.txt
+*.cover
+
+# Editor/OS cruft
+.DS_Store
+.idea/
